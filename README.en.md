@@ -47,15 +47,15 @@ End-to-end platform for real-time public transit tracking and management, combin
 
 <div align="center">
 
-[![Tech Stack](https://skillicons.dev/icons?i=ts,js,cpp,html,css,nodejs,express,nestjs,react,postgres,mysql,mongodb,azure,vercel,git,github,githubactions,postman&perline=9)](https://skillicons.dev)
+[![Tech Stack](https://skillicons.dev/icons?i=ts,js,cpp,html,css,nodejs,express,nestjs,react,vite,electron,postgres,mysql,mongodb,azure,vercel,git,github,githubactions,postman&perline=10)](https://skillicons.dev)
 
 </div>
 
 | Category | Technologies |
 | :--- | :--- |
 | **Languages** | TypeScript, JavaScript, C++, HTML5, CSS3, PowerShell |
-| **Backend** | Node.js, Express.js, NestJS, REST APIs, JWT, Nodemon |
-| **Frontend & Mobile** | React, React Native, Expo, React Router, React Hook Form |
+| **Backend** | Node.js, Express.js, NestJS, REST APIs, JWT, Joi, bcryptjs, Nodemon |
+| **Frontend, Mobile & Desktop** | React, React Native, Expo, Electron, Vite, Mantine UI, React Router, React Hook Form, Axios, PostCSS |
 | **Databases** | PostgreSQL, MySQL, MariaDB, MongoDB, Microsoft SQL Server |
 | **Cloud & DevOps** | Microsoft Azure, Vercel, Git, GitHub, GitHub Actions |
 | **Tools** | Postman, Insomnia, ESLint, Prettier, Biome, Trello, Notion |

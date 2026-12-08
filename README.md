@@ -47,15 +47,15 @@ Plataforma integral de seguimiento y gestión de rutas de transporte público en
 
 <div align="center">
 
-[![Tech Stack](https://skillicons.dev/icons?i=ts,js,cpp,html,css,nodejs,express,nestjs,react,postgres,mysql,mongodb,azure,vercel,git,github,githubactions,postman&perline=9)](https://skillicons.dev)
+[![Tech Stack](https://skillicons.dev/icons?i=ts,js,cpp,html,css,nodejs,express,nestjs,react,vite,electron,postgres,mysql,mongodb,azure,vercel,git,github,githubactions,postman&perline=10)](https://skillicons.dev)
 
 </div>
 
 | Categoría | Tecnologías |
 | :--- | :--- |
 | **Lenguajes** | TypeScript, JavaScript, C++, HTML5, CSS3, PowerShell |
-| **Backend** | Node.js, Express.js, NestJS, APIs REST, JWT, Nodemon |
-| **Frontend & Mobile** | React, React Native, Expo, React Router, React Hook Form |
+| **Backend** | Node.js, Express.js, NestJS, APIs REST, JWT, Joi, bcryptjs, Nodemon |
+| **Frontend, Mobile & Desktop** | React, React Native, Expo, Electron, Vite, Mantine UI, React Router, React Hook Form, Axios, PostCSS |
 | **Bases de Datos** | PostgreSQL, MySQL, MariaDB, MongoDB, Microsoft SQL Server |
 | **Cloud & DevOps** | Microsoft Azure, Vercel, Git, GitHub, GitHub Actions |
 | **Herramientas** | Postman, Insomnia, ESLint, Prettier, Biome, Trello, Notion |
